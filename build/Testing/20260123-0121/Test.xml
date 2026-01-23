@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Site BuildName="Darwin-clang++"
+	BuildStamp="20260123-0121-Experimental"
+	Name="Emilys-MacBook-Air.local"
+	Generator="ctest-4.2.1"
+	CompilerName="/usr/bin/clang++"
+	CompilerVersion="12.0.5.12050022"
+	OSName="macOS"
+	Hostname="Emilys-MacBook-Air.local"
+	OSRelease="11.7.10"
+	OSVersion="20G1427"
+	OSPlatform="x86_64"
+	Is64Bits="1"
+	VendorString="GenuineIntel"
+	VendorID="Intel Corporation"
+	FamilyID="6"
+	ModelID="61"
+	ModelName="Intel(R) Core(TM) i7-5650U CPU @ 2.20GHz"
+	ProcessorCacheSize="32768"
+	NumberOfLogicalCPU="4"
+	NumberOfPhysicalCPU="2"
+	TotalVirtualMemory="2048"
+	TotalPhysicalMemory="8192"
+	LogicalProcessorsPerPhysical="8"
+	ProcessorClockFrequency="2200"
+	>
+	<Testing>
+		<StartDateTime>Jan 22 18:21 MST</StartDateTime>
+		<StartTestTime>1769131275</StartTestTime>
+		<TestList/>
+		<EndDateTime>Jan 22 18:21 MST</EndDateTime>
+		<EndTestTime>1769131275</EndTestTime>
+		<ElapsedMinutes>0</ElapsedMinutes>
+	</Testing>
+</Site>
