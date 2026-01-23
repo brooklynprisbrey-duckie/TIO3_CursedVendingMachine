@@ -3,6 +3,12 @@
 #include <ctime>
 #include <iomanip>
 
+struct menu{
+    int code;
+    std::string food;
+    float price;
+};
+
 int main()
 {
     //instantiating random number generator
