@@ -13,10 +13,6 @@ int main()
 {
     //instantiating random number generator
     srand(static_cast<unsigned int>(time(nullptr)));
-    std::cout << "testing";
-    menu Candy;
-    Candy.code = 1;
-    Candy.food = "Candy";
-    Candy.price = 0.75;
+
     return 0;
 }
